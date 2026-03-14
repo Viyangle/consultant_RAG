@@ -5,6 +5,12 @@ spring:
     redis:
           host: localhost
           port: 6379
+  datasource:
+    driver-class-name: com.mysql.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/volunteer
+    username: root
+    password: 123456
+
 
 langchain4j:
   open-ai:
@@ -38,3 +44,7 @@ langchain4j:
 logging:
   level:
     dev.langchain4j: DEBUG
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true

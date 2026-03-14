@@ -13,7 +13,8 @@ import reactor.core.publisher.Flux;
         streamingChatModel = "openAiStreamingChatModel",
         chatMemory = "chatMemory",
         chatMemoryProvider = "chatMemoryProvider",
-        contentRetriever = "contentRetriever"
+        contentRetriever = "contentRetriever",
+        tools = "reservationTool"
 )
 public interface ConsultantService {
     @SystemMessage(fromResource = "system.txt")
